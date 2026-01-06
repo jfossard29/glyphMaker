@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://duudrvf3yaln2"]
+
+[ext_resource type="Script" uid="uid://36h2afexb8fr" path="res://Scripts/glyphs/glyph_drawer.gd" id="1_jdqy1"]
+[ext_resource type="PackedScene" uid="uid://ddwnxxud2omxw" path="res://Scenes/Interface.tscn" id="2_qwn8n"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_jdqy1")
+
+[node name="Interface" parent="." instance=ExtResource("2_qwn8n")]
